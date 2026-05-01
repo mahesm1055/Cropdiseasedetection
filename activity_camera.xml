@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Background image or Camera preview -->
+
+    <!-- Close icon -->
+
+    <ImageView
+        android:id="@+id/plantImage"
+        android:layout_width="278dp"
+        android:layout_height="458dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="45dp"
+        android:layout_marginEnd="60dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/img_19" />
+
+    <ImageView
+        android:id="@+id/btnClose"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_margin="16dp"
+        android:src="@android:drawable/ic_menu_close_clear_cancel"/>
+
+    <!-- Scan overlay icon -->
+    <ImageView
+        android:id="@+id/scanOverlay"
+        android:layout_width="129dp"
+        android:layout_height="181dp"
+        android:layout_centerInParent="true"
+        android:src="@drawable/img_14" />
+
+    <!-- Bottom bar -->
+    <LinearLayout
+        android:id="@+id/bottomBar"
+        android:layout_width="match_parent"
+        android:layout_height="106dp"
+        android:layout_alignParentBottom="true"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:padding="24dp">
+
+        <!-- Gallery icon -->
+        <ImageView
+            android:id="@+id/btnGallery"
+            android:layout_width="51dp"
+            android:layout_height="59dp"
+            android:layout_weight="1"
+            android:src="@drawable/img_10" />
+
+        <!-- Capture button -->
+
+        <!-- Share icon -->
+
+        <ImageView
+            android:id="@+id/btnCapture"
+            android:layout_width="195dp"
+            android:layout_height="52dp"
+            android:layout_weight="1"
+            android:src="@drawable/img_13" />
+
+        <ImageView
+            android:id="@+id/btnShare"
+            android:layout_width="109dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:src="@drawable/img_15" />
+
+    </LinearLayout>
+
+</RelativeLayout>

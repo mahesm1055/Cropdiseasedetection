@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/aatha"
+    android:padding="16dp">
+
+    <!-- Welcome Text -->
+    <TextView
+        android:id="@+id/tvWelcome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Welcome to HomeActivity!"
+        android:textSize="24sp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="24dp" />
+
+    <!-- Search View -->
+    <androidx.appcompat.widget.SearchView
+        android:id="@+id/searchView"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_below="@id/tvWelcome"
+        android:layout_marginTop="16dp"
+        android:background="#F7F6F8" />
+
+    <!-- Menu Icon (Top Left) -->
+    <ImageView
+        android:id="@+id/imageView18"
+        android:layout_width="51dp"
+        android:layout_height="40dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentStart="true"
+        android:src="@drawable/list" />
+
+    <!-- Settings Icon (Top Right) -->
+    <ImageView
+        android:id="@+id/imageView20"
+        android:layout_width="37dp"
+        android:layout_height="40dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:src="@drawable/img_8" />
+
+    <!-- Search Icon (Bottom Left) -->
+
+    <!-- Time Icon (Bottom Right) -->
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="68dp"
+        android:layout_height="42dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="-1dp"
+        android:layout_marginBottom="-2dp"
+        android:src="@drawable/img_11" />
+
+    <!-- Camera Icon (Bottom Center) -->
+
+    <!-- Profile Icon (Bottom Far Right) -->
+
+    <!-- Home Icon (Bottom Far Left) -->
+
+    <ImageView
+        android:id="@+id/imageView6"
+        android:layout_width="59dp"
+        android:layout_height="41dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="59dp"
+        android:layout_marginBottom="17dp"
+        android:src="@drawable/img_12" />
+
+    <ImageView
+        android:id="@+id/imageView15"
+        android:layout_width="50dp"
+        android:layout_height="52dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="145dp"
+        android:layout_marginBottom="27dp"
+        android:src="@drawable/img_9" />
+
+    <ImageView
+        android:id="@+id/imageView16"
+        android:layout_width="35dp"
+        android:layout_height="35dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="-1dp"
+        android:layout_marginBottom="17dp"
+        android:layout_toStartOf="@id/imageView6"
+        android:src="@drawable/img_7" />
+
+    <ImageView
+        android:id="@+id/imageView17"
+        android:layout_width="31dp"
+        android:layout_height="27dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="15dp"
+        android:layout_marginBottom="11dp"
+        android:layout_toEndOf="@id/imageView"
+        android:src="@drawable/img_10" />
+
+    <ImageView
+        android:id="@+id/imageViewHelp"
+        android:layout_width="35dp"
+        android:layout_height="35dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="-145dp"
+        android:layout_marginBottom="18dp"
+        android:layout_toStartOf="@id/imageView16"
+        android:src="@drawable/img_21" />
+</RelativeLayout>

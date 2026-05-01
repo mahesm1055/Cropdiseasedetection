@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#A8DADC"
+        android:padding="16dp">
+
+        <!-- Toolbar -->
+        <RelativeLayout
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp"
+            android:background="#000">
+
+            <ImageView
+                android:id="@+id/menuIcon"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@android:drawable/ic_menu_sort_by_size"
+                android:layout_alignParentStart="true"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="HELP"
+                android:textColor="#FFF"
+                android:textSize="18sp"
+                android:layout_centerInParent="true"/>
+
+            <ImageView
+                android:id="@+id/profileIcon"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@android:drawable/ic_menu_myplaces"
+                android:layout_alignParentEnd="true"/>
+        </RelativeLayout>
+
+        <!-- Notification Icon -->
+        <ImageView
+            android:id="@+id/notificationIcon"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_below="@id/toolbar"
+            android:layout_marginTop="12dp"
+            android:src="@android:drawable/ic_dialog_info" />
+
+        <!-- Crop Image -->
+        <ImageView
+            android:id="@+id/cropImage"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:layout_below="@id/notificationIcon"
+            android:layout_marginTop="8dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/img_19" />
+
+        <!-- Detected Disease Label -->
+        <TextView
+            android:id="@+id/tvDisease"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/cropImage"
+            android:layout_centerHorizontal="true"
+            android:text="Bacterial diseases"
+            android:textColor="#FF0000"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="4dp"/>
+
+        <!-- Solution Label -->
+        <TextView
+            android:id="@+id/tvSolutionLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvDisease"
+            android:layout_marginTop="16dp"
+            android:text="Solution:"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <!-- Solution Box -->
+        <LinearLayout
+            android:id="@+id/solutionBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvSolutionLabel"
+            android:layout_marginTop="8dp"
+            android:orientation="vertical"
+            android:padding="12dp"
+            android:background="@android:color/white"
+            android:elevation="4dp">
+
+            <!-- Solution points -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="👉 Farmers are unable to diagnose properly what disease their crops are affected with: Nutrient Deficiency or Bacterial attack." />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="👉 Ignorance leads to indiscriminate use of chemical pesticides, insecticides, or frequent doses of fertilizers." />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="👉 This is an easy, eco-friendly solution to this problem." />
+
+        </LinearLayout>
+
+        <!-- OK Button -->
+        <Button
+            android:id="@+id/btnOk"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/solutionBox"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="24dp"
+            android:text="OK"
+            android:textStyle="bold"
+            android:textColor="#FFF"
+            android:background="#FF0000"/>
+
+    </RelativeLayout>
+</ScrollView>
